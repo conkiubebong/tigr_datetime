@@ -1,11 +1,17 @@
 {
   "name": "tigr_datetime",
   "description": "Dates and times: parse and format ISO 8601, convert to and from Unix time, calendar arithmetic and durations.",
-  "latest": "v0.1.0",
+  "latest": "v0.2.0",
   "versions": {
     "v0.1.0": {
       "url": "https://github.com/conkiubebong/tigr-datetime/releases/download/v0.1.0/tigr-datetime-v0.1.0.zip",
       "sha256": "97307282ff7996f6e3d7497f294ff837739f2f03c0b0155db69242fa3a2355ea",
+      "dependencies": {}
+    },
+    "v0.2.0": {
+      "url": "https://github.com/conkiubebong/tigr_datetime/releases/download/v0.2.0/tigr_datetime-v0.2.0.zip",
+      "sha256": "04cf8c667162b151e4f301784430d787fc972df937446da50ad879e8addf65df",
+      "date": "2026-12-15",
       "dependencies": {}
     }
   },
