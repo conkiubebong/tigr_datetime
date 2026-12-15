@@ -1,4 +1,4 @@
-# tigr-datetime documentation
+# tigr_datetime documentation
 
 - [Parsing and formatting](parsing.md): ISO 8601 text, UTC offsets, what is not validated.
 - [Arithmetic](arithmetic.md): Unix time, durations, differences, weekdays, leap years.

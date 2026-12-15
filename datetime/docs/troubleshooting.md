@@ -4,10 +4,10 @@
 
 ## `module datetime has no method ...`
 
-The compiler has a built-in module called `datetime`. It is used when this package is not found, so the error means the compiler did not see the package. Pass the clone with `--path`, or run from the project where `daomai install tigr-datetime` recorded the module.
+The compiler has a built-in module called `datetime`. It is used when this package is not found, so the error means the compiler did not see the package. Pass the clone with `--path`, or run from the project where `daomai install tigr_datetime` recorded the module.
 
 ```
-daomai run --path path/to/tigr-datetime app.tg
+daomai run --path path/to/tigr_datetime app.tg
 ```
 
 ## `trap: index out of range`

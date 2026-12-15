@@ -1,17 +1,17 @@
-# tigr-datetime
+# tigr_datetime
 
 Dates and times for Tigr: parse and format ISO 8601, convert to and from Unix time, calendar arithmetic and durations. Everything is UTC. `now()` is a stub that always returns 2024-01-01T00:00:00Z. Tested on Windows x64.
 
 ## Install
 
 ```
-daomai install tigr-datetime
+daomai install tigr_datetime
 ```
 
 The v0.1.0 release archive is currently not downloadable, so this command fails. Until it is published, clone this repository and pass it to the compiler:
 
 ```
-daomai run --path path/to/tigr-datetime app.tg
+daomai run --path path/to/tigr_datetime app.tg
 ```
 
 ## Quick start

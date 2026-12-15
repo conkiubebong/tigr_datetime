@@ -1,8 +1,8 @@
 # Module map
 
-**tigr-datetime**: dates and times in UTC.
+**tigr_datetime**: dates and times in UTC.
 
-- Distribution: `tigr-datetime`. Import name: `datetime`.
+- Distribution: `tigr_datetime`. Import name: `datetime`.
 - Dependencies: none.
 
 ## Capabilities

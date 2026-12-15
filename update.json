@@ -1,5 +1,5 @@
 {
-  "name": "tigr-datetime",
+  "name": "tigr_datetime",
   "description": "Dates and times: parse and format ISO 8601, convert to and from Unix time, calendar arithmetic and durations.",
   "latest": "v0.1.0",
   "versions": {
@@ -12,5 +12,7 @@
   "imports": [
     "datetime"
   ],
-  "verified_targets": ["windows-x64"]
+  "verified_targets": [
+    "windows-x64"
+  ]
 }
