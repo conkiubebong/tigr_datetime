@@ -4,8 +4,17 @@
   "summary": "UTC dates and times: parse and format ISO 8601, convert to and from Unix time, calendar arithmetic and durations.",
   "domain": "math-data",
   "use_when": "Parse or format ISO 8601 and do date arithmetic in UTC; now() is a stub, so pass the current time in yourself.",
-  "keywords": ["datetime", "iso 8601", "unix time", "timestamp", "timedelta", "date", "calendar", "utc"],
-  "latest": "v0.2.0",
+  "keywords": [
+    "datetime",
+    "iso 8601",
+    "unix time",
+    "timestamp",
+    "timedelta",
+    "date",
+    "calendar",
+    "utc"
+  ],
+  "latest": "v0.2.1",
   "versions": {
     "v0.1.0": {
       "url": "https://github.com/conkiubebong/tigr-datetime/releases/download/v0.1.0/tigr-datetime-v0.1.0.zip",
@@ -15,6 +24,12 @@
     "v0.2.0": {
       "url": "https://github.com/conkiubebong/tigr_datetime/releases/download/v0.2.0/tigr_datetime-v0.2.0.zip",
       "sha256": "04cf8c667162b151e4f301784430d787fc972df937446da50ad879e8addf65df",
+      "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.2.1": {
+      "url": "https://github.com/conkiubebong/tigr_datetime/releases/download/v0.2.1/tigr_datetime-v0.2.1.zip",
+      "sha256": "2fa5d11d9814603de3c069711a35ddf0186345a6d775f7f8a2a8ee9479503ad6",
       "date": "2026-12-15",
       "dependencies": {}
     }
