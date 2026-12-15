@@ -1,4 +1,4 @@
-# tigr-datetime / datetime/__init__.tg
+# tigr_datetime / datetime/__init__.tg
 #
 # Dates and times: ISO 8601 parse/format, Unix timestamp conversion,
 # calendar arithmetic and durations.

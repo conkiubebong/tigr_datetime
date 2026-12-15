@@ -1,6 +1,10 @@
 {
   "name": "tigr_datetime",
   "description": "Dates and times: parse and format ISO 8601, convert to and from Unix time, calendar arithmetic and durations.",
+  "summary": "UTC dates and times: parse and format ISO 8601, convert to and from Unix time, calendar arithmetic and durations.",
+  "domain": "math-data",
+  "use_when": "Parse or format ISO 8601 and do date arithmetic in UTC; now() is a stub, so pass the current time in yourself.",
+  "keywords": ["datetime", "iso 8601", "unix time", "timestamp", "timedelta", "date", "calendar", "utc"],
   "latest": "v0.2.0",
   "versions": {
     "v0.1.0": {
